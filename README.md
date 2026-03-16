@@ -32,7 +32,9 @@ cargo run --release -- -s 10 -o ./tpox_delta_10
 
 ## Attribution and License
 
-Based on the [TPoX generator](http://tpox.sourceforge.net/) which is under CPL 1.0. This project is under the modern equivalend EPL 2.0
+Based on the [TPoX generator](http://tpox.sourceforge.net/) which is under CPL 1.0. This project is under the modern equivalend EPL 2.0 see [LICENSE](./LICENSE)
+
+IBM's TPoX generator project's license
 
 ```
 --------------------------------------------------------------------------------
